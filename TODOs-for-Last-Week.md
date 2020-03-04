@@ -1,4 +1,5 @@
 ## Lists
+* Make list items actionable (at least delete)
 * Styles for UserLists, especially New List form
 * Styles for List Item table
 * Added items need to conform to columns in List Item table
