@@ -4,8 +4,8 @@
 * Styles for List Item table
 * Added items need to conform to columns in List Item table
 * Ability to delete list(s) as well as editting.
-* Duplicating this list I believe is a requirement
-  * Could this be achieved by selecting a list and having a function that 'copies' that listid as a new list? add -Copy to the end of duplicate?
+* Duplicating list
+  * I believe is a requirement. Could this be achieved by selecting a list and having a function that 'copies' that listid as a new list? add -Copy to the end of duplicate?
 
 ##  Items
 * "New Item" & "New Price" form validation (avoid crash on no store selected)
