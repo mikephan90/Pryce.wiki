@@ -19,7 +19,7 @@
   * Search -> Select Item -> ItemInfo. From here it should open the 'Reviews' screen that I had forgotten
 
 ##  Search
-* Function crashes as it currently requires list_id.
+* Function crashes as it currently requires list_id. (Edit: looks fixed)
 * Should use a table like the list details to display 'Item name' - 'Lowest Price' - 'Store Name'
 
 ## Shopping Experience Ratings/Comments in Recommendations
