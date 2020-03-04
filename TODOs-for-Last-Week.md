@@ -5,5 +5,6 @@
 
 ##  Items
 * New Item form validation (avoid crash on no store selected)
-* Item page has no details of newly scanned/added item
+* ItemInfo page has no details of newly scanned/added item
+* ItemInfo page has no store selector
 
