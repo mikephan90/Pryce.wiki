@@ -10,8 +10,10 @@
 * ItemInfo page should be styled to look more like the proposal in the wireflow.
 
 ## Shopping Experience Ratings/Comments in Recommendations
-* Shopping experience ratings should be shown alongside "recommendations". (This is a requirement.)  
-  * This might mean showing the average rating next to the store name on any Price list in the application (for instance, ItemInfo page)
+* Shopping experience ratings should be shown alongside "recommendations". (This is a requirement.)
+  * The Ratings screen appears after adding a price, and successfully takes in comments & ratings from a user.
+  * These ratings need to be displayed somewhere.  The /stores/[store_id]/comments route has been updated to include the "avg_rating" for a store alongside an array of "comments".    
+  * We could meet this requirement by showing the average rating next to the store name on any price list in the application (for instance, ItemInfo page)
   * Can be represented as star icons, like on the Rating screen.
   * Clicking on a rating should bring up the list of comments for that store.
   * Maybe this means making a profile page for each store?
