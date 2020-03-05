@@ -1,16 +1,26 @@
 # Requirements
 ## Granular Requirements:
 App or responsive website (run on mobile and tablet and preferably desktop too)
+
 User accounts and authentication
+
 The store is known from GPS and reverse-geocode.
+
 Scan barcodes of items and enter prices.
+
 Users can enter a shopping list (and maybe favorite brands), and then the system will tell them which stores have the current lowest prices for their list.
+
 System saves user's shopping list and can clone or edit it.
+
 Users can enter comments and ratings for the shopping experience as a whole, which appear in the recommendations.
+
 ## Stretch Requirements:
 What is the incentive to enter the data? Merit badges kind of like Stackoverflow?
+
 Sale prices may have ended. What is a way to convey to users how 'stale' the data is?
+
 Take pics and upload to the site. Will be converted to thumbnails and appear next to recommendations.
+
 Deliver targeted coupons to the app in some way (3rd-party coupon integration)
 
 
