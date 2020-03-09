@@ -1,3 +1,9 @@
+# Issues
+* Register form broken
+* ItemInfo is stale after first item added; screen doesn't unmount--consider voiding state in focus listener?
+* login form moving _after_ user press
+* warn on adding duplicate to list
+
 # Requirements
 ## Granular Requirements:
 * App or responsive website (run on mobile and tablet and preferably desktop too)
