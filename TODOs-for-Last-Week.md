@@ -4,7 +4,7 @@
 * In Register form, default value still present after user enters name in field
 * ItemInfo shows "undefined - undefined" after scanning and rating new item 
 * login form moving _after_ user press
-* need to warn on adding duplicate to list
+* need to warn on adding duplicate to list (ideally show quantity on list and ask to increment)
 
 # Requirements
 ## Granular Requirements:
