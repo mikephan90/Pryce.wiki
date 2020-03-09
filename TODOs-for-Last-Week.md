@@ -5,6 +5,7 @@
 * ~~ItemInfo shows "undefined - undefined" after scanning and rating new item~~ 
 * login form moving _after_ user press
 * need to warn on adding duplicate to list (ideally show quantity on list and ask to increment)
+* search does not show results
 
 # Requirements
 ## Granular Requirements:
