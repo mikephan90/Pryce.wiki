@@ -1,8 +1,8 @@
 # Issues
-* Register form broken
-* ItemInfo is stale after first item added; screen doesn't unmount--consider voiding state in focus listener?
+* Register form broken (password field masking and validation)
+* ItemInfo is stale after first item added; screen doesn't unmount--consider clearing state in focus listener?
 * login form moving _after_ user press
-* warn on adding duplicate to list
+* need to warn on adding duplicate to list
 
 # Requirements
 ## Granular Requirements:
